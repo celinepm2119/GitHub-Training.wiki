@@ -19,12 +19,12 @@ We’re looking for some top notch entrepreneurial talent with a track record of
 
 ### Finance Wizards:
 
-•	Develop business cases for the launch of new products and services
-•	Develop detailed financial models tracking product profitability and capital investment ROI.
-•	Analyze product profitability relative to invested capital and drive improvements in optimal pricing strategies to maximize margins.
-•	Perform SWOT analysis relative to customers and competitors and recommend strategies to improve penetration of the company’s offerings.
-•	Analyze, develop, and improve on operating and capital budgeting processes.
-•	Develop and prepare presentations for debt and equity investors.
++ Develop business cases for the launch of new products and services
++ Develop detailed financial models tracking product profitability and capital investment ROI.
++ Analyze product profitability relative to invested capital and drive improvements in optimal pricing strategies to maximize margins.
++ Perform SWOT analysis relative to customers and competitors and recommend strategies to improve penetration of the company’s offerings.
++ Analyze, develop, and improve on operating and capital budgeting processes.
++ Develop and prepare presentations for debt and equity investors.
 	
 We’re a nimble, fast moving team promising direct exposure to the leaders who are making it all happen during this hyper-growth phase. We are open to considering undergraduate and MBA candidates for both summer internships and/or permanent placement if the fit is right.
 

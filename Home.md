@@ -1,3 +1,5 @@
+![CFN Services logo](http://www.cfnservices.com/wp-content/uploads/2014/11/cfn-logo-with-tag.png)
+***
 # Wanted: Marketing and Finance Wizards
 
 ## Why join a company when you can build one?

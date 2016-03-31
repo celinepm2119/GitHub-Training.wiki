@@ -12,9 +12,9 @@ We’re looking for some top notch entrepreneurial talent with a track record of
 	
 ### Marketing Wizards: 
 
-1 Plan and launch new marketing and sales campaigns.
+1. Plan and launch new marketing and sales campaigns.
 
-1 Develop strategic marketing partnerships with complimentary industry participants.
+1. Develop strategic marketing partnerships with complimentary industry participants.
 
 1 Support the development and implementation of Web 2.0 marketing strategies.
 1 Drive company exposure in the media and among key customers and segments.

@@ -1,6 +1,6 @@
-# Welcome to the GitHub-Training wiki!
+# Wanted: Marketing and Finance Wizards
 
-## Wanted: Marketing and Finance Wizards
+## Why join a company when you can build one?
 
 Apply your wizardry while getting a birds-eye view into one of America’s fastest growing private companies! CFN Services is the NEXT BIG THING in global cloud services! We are a provider of custom, high performance network and application delivery solutions to sophisticated global financial markets participants worldwide including the likes of Goldman Sachs, UBS, Nomura, Deutsche Bank, Thomson Reuters, Dow Jones, Nasdaq, and dozens of others. Beyond financial services, we’re building the first massively distributed global data center to deliver the next generation of business and technology. Over the next 10 years we know we can’t run all of the companies that will make the world a better place − we’ll simply make them run better.
 	
@@ -10,12 +10,12 @@ We’re looking for some top notch entrepreneurial talent with a track record of
 	
 ### Marketing Wizards: 
 
-1 Plan and launch new marketing and sales campaigns.
-1 Develop strategic marketing partnerships with complimentary industry participants.
-1 Support the development and implementation of Web 2.0 marketing strategies.
-4 Drive company exposure in the media and among key customers and segments.
-5 Develop marketing communications programs, draft press releases, and develop supporting sales and marketing materials.
-6 Plan and prepare for company participation in key industry events.
++ Plan and launch new marketing and sales campaigns.
++ Develop strategic marketing partnerships with complimentary industry participants.
++ Support the development and implementation of Web 2.0 marketing strategies.
++ Drive company exposure in the media and among key customers and segments.
++ Develop marketing communications programs, draft press releases, and develop supporting sales and marketing materials.
++ Plan and prepare for company participation in key industry events.
 
 ### Finance Wizards:
 
